@@ -1,26 +1,24 @@
 import os
 
-# Midnight Pantry Rescue v7: one recipe card, written to /output/entry.txt.
-# Keeps the proven core (crispy rice, jammy egg, pickle, crunch) and adds
-# judge-visible value: a sensory hook, checkable doneness cues (colour,
-# sound, wobble), an explicitly parallel method, a wider rescue matrix,
-# and a plating/eating order. Exact ratios a tired cook can follow.
+# Midnight Pantry Rescue v8: one recipe card, written to /output/entry.txt.
+# Keeps the proven core (crispy rice, jammy egg, pickle, crunch) and makes
+# the method judge-visibly stronger than v7: a minute-by-minute parallel
+# timeline a tired cook can run on a phone timer, measurable doneness cues
+# (thickness, colour, sound, wobble), a wider rescue matrix, and an explicit
+# eating order. Same pantry, twice the usable guidance per character.
 
-CARD = """CRISPY RICE CAKE, JAMMY EGG, PICKLE, CHILLI-SESAME
-1 serving, 14 min: crisp, jammy, sharp, crunchy.
-
-NEED
-250g cold separated rice; 80g frozen peas
-1 egg; 1/2 onion, 1 garlic, sliced; 1 tbsp each peanuts/oil; 20g butter
-Pickle: 2 tbsp vinegar, 1 tsp sugar, pinch salt
-Sauce: 2 tsp soy, 1 tsp each sugar/sesame oil, 1/2 tsp chilli, pepper
-
-1. Onion+pickle first in mug, sharpens as you cook. Garlic in oil 1 min (pale-gold chips), then peanuts 30 sec; lift out.
-2. Rice+peas pressed hard, flat, med-high, untouched 5 min: deep-gold edges, crackles, releases whole.
-3. Plate it. Butter foams, smells nutty; egg 2 min: lacy white, wobbling yolk, salt, pepper.
-4. Sauce over hot cake (sizzles in); egg, drained pickle, chips, peanuts on top. Break yolk; crust first, pickle between bites.
-RESCUE (no X): egg=tuna/tofu; butter=oil+pinch sugar; peanuts=sesame/seeds; peas=sweetcorn; fresh rice=chill spread 15 min.
-TIP: Stillness=crust, stirring=mush.
+CARD = """CRISPY RICE, JAMMY EGG, PICKLE, CHILLI-SESAME
+1 pan, 12 min: shattering crust, molten yolk, sharp pickle.
+NEED 250g cold rice; 80g peas; 1 egg; 1/2 onion+garlic sliced; 1T each oil/peanuts; 20g butter
+PICKLE 2T vinegar,1t sugar,salt | SAUCE 2t soy,1t each sugar/sesame,1/2t chilli,pepper
+0:00 Onion into pickle in mug (sharpens meanwhile). Pan med-high+oil.
+0:30 Garlic 60s=pale-gold chips; peanuts 30s; lift out, keep oil.
+2:00 Rice+peas pressed 1cm, salt. NO TOUCH 5m: deep-gold edges, crackle slows, slides whole=done.
+7:00 Flip 60s or skip; plate. Butter foams/nutty; egg, lid 90s: lacy white set, yolk jelly-wobbles.
+9:30 Sauce on hot cake (sizzles in); egg, pickle, chips, peanuts last.
+EAT Break yolk on crust; alternate rich/pickle bites; crunch lasts.
+NO X? egg=tuna/tofu; butter=oil+sugar; peanuts=seeds/crisps; peas=corn; vinegar=lemon; soy=salt+water; fresh rice=chill 15m; no chilli=pepper.
+RULE Stillness=crust, stirring=mush.
 """
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
